@@ -78,9 +78,8 @@ def main() -> None:
     out = RESULTS_DIR / "RT_summary.csv"
     print(f"[3/3] Writing results to {out} ...")
     RESULTS_DIR.mkdir(exist_ok=True)
-    # Semicolon separator + BOM so Dutch-locale Excel opens it in columns.
-    with open(out, "w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=columns, restval="", delimiter=";")
+    with open(out, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=columns, restval="")
         writer.writeheader()
         writer.writerows(records)
 
