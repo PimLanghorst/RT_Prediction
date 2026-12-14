@@ -1,0 +1,10 @@
+# Python 3.13.5
+# Set up a project-local environment (not a system-wide install):
+#   python -m venv .venv
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+xgboost==3.4.1
+scipy==1.18.1
+matplotlib==3.11.2
